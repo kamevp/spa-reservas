@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de reservas - SPA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Reservas del SPA</h1>
+    </header>
+
+    <section id="reservas">
+        <h2>Reservas del día</h2>
+
+        <div id="lista-reservas">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Servicio</th>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Duración</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-reservas">
+                    <!-- Aquí se agregan las filas desde app.js -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="agregar-reserva">
+        <h2>Agregar nueva reserva</h2>
+
+        <form id="form-reserva">
+
+            <label>Cliente:</label>
+            <input type="text" id="cliente" required>
+
+            <label>Servicio:</label>
+            <input type="text" id="servicio" required>
+
+            <label>Fecha:</label>
+            <input type="date" id="fecha" required>
+
+            <label>Hora:</label>
+            <input type="time" id="hora" required>
+
+            <label>Duración (min):</label>
+            <input type="number" id="duracion" required>
+
+            <label>Estado:</label>
+            <select id="estado" required>
+                <option value="pendiente">Pendiente</option>
+                <option value="confirmada">Confirmada</option>
+                <option value="cancelada">Cancelada</option>
+            </select>
+
+            <button type="submit" id="btn-guardar">Guardar reserva</button>
+        </form>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
